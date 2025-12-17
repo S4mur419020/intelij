@@ -13,13 +13,14 @@ public class Main {
 
         f.setLayout(new FlowLayout());
         JButton b =new JButton("Bezár");
-        JButton b2 =new JButton("Megnyit");
+
 
         f.add(b);
         f.setVisible(true);
         b.addActionListener(new ActionListener() {
             @Override
             public void actionPerformed(ActionEvent e) {
+                f.dispose();
                 System.exit(0);
             }
         });
